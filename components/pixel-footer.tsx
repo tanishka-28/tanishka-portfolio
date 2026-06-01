@@ -9,10 +9,9 @@ export function PixelFooter() {
   const currentYear = new Date().getFullYear();
   
   const socialLinks = [
-    { icon: <GithubIcon size={24} />, href: "https://github.com", label: "GitHub" },
-    { icon: <TwitterIcon size={24} />, href: "https://twitter.com", label: "Twitter" },
+    { icon: <GithubIcon size={24} />, href: "https://github.com/tanishka-28", label: "GitHub" },
     { icon: <InstagramIcon size={24} />, href: "https://instagram.com", label: "Instagram" },
-    { icon: <LinkedinIcon size={24} />, href: "https://linkedin.com", label: "LinkedIn" },
+    { icon: <LinkedinIcon size={24} />, href: "https://www.linkedin.com/in/tanishka-wagh-43092834a", label: "LinkedIn" },
   ];
 
   const footerLinks = [
@@ -84,7 +83,7 @@ export function PixelFooter() {
             © {currentYear} PixelPortfolio. All rights reserved.
           </p>
           <p className="text-sm mt-2">
-            Crafted with 🍔 and pixel love
+            Created by Tanishka wagh. 
           </p>
         </div>
       </div>

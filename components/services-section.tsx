@@ -5,23 +5,23 @@ import { CodeIcon, PaintbrushIcon, LayoutIcon, RocketIcon } from "lucide-react";
 
 const services = [
   {
-    title: "Web Development",
-    description: "Custom websites built with modern technologies for optimal performance and user experience.",
+    title: "Communication",
+    description: "Effective verbal and written communication skills for collaborating with teams and clients.",
     icon: <CodeIcon className="h-10 w-10" />,
   },
   {
-    title: "UI/UX Design",
-    description: "Intuitive and visually appealing designs that create meaningful experiences for users.",
+    title: "Leadership",
+    description: "Ability to lead and manage teams effectively, driving projects to successful completion.",
     icon: <PaintbrushIcon className="h-10 w-10" />,
   },
   {
-    title: "Brand Identity",
-    description: "Cohesive visual systems that communicate your brand's unique story and values.",
+    title: "Dance (Nrutya)",
+    description: "Expressive dance performances showcasing cultural heritage and artistic expression.",
     icon: <LayoutIcon className="h-10 w-10" />,
   },
   {
-    title: "Digital Marketing",
-    description: "Strategic campaigns that increase visibility and drive engagement with your target audience.",
+    title: "Public Speaking",
+    description: "Confident and engaging presentation skills for delivering compelling messages to diverse audiences.",
     icon: <RocketIcon className="h-10 w-10" />,
   },
 ];
@@ -29,7 +29,7 @@ const services = [
 export function ServicesSection() {
   return (
     <section className="container mx-auto px-4 py-16">
-      <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">My Services</h2>
+      <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">Non Tech Skills</h2>
       
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
         {services.map((service, index) => (

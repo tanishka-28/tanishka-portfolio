@@ -1,4 +1,4 @@
-import Image from "next/image";
+
 import Link from "next/link";
 import { PixelSeparator } from "@/components/pixel-separator";
 import { ArrowLeftIcon, ExternalLinkIcon } from "lucide-react";
@@ -6,61 +6,41 @@ import { Button } from "@/components/ui/button";
 
 // Sample works data (in a real app, this would come from a database)
 const works = {
-  "pixel-arcade": {
-    title: "Pixel Arcade",
-    description: "A retro-inspired game collection with modern gameplay mechanics.",
+  "faculty-funding": {
+    title: "Faculty Funding Proposal Management System",
+    description: "A web application designed to streamline the proposal submission and review process for faculty funding opportunities.",
     content: `
-      Pixel Arcade is a collection of classic arcade games reimagined with modern gameplay mechanics while maintaining the charm of pixel art aesthetics.
+      A system designed to streamline the proposal submission and review process for faculty funding opportunities.
 
-      The project combines nostalgic visual elements with contemporary game design principles to create an engaging gaming experience that appeals to both retro gaming enthusiasts and modern players.
+      The project combines admin functionalities with a user-friendly interface to facilitate seamless proposal management.
 
       Key Features:
 
-      1. Multiple Classic Games
-      2. Modern Controls
-      3. Responsive Design
-      4. Cross-platform Compatibility
-      5. Local Multiplayer Support
+      1. Comprehensive Proposal Management
+      2. Role-based Access Control
+      3. Real-time Notifications
+      4. Document Management
+      5. Analytics Dashboard
 
       Technical Stack:
 
       - React for UI components
-      - Canvas API for game rendering
-      - Web Audio API for sound effects
-      - Local Storage for high scores
-      - Responsive controls for both desktop and mobile
+      - MysQL for database management
+      - Java servlets for backend logic
+      - Html/CSS for frontend design
+      - javascript for interactivity
     `,
-    imageUrl: "https://images.pexels.com/photos/3165335/pexels-photo-3165335.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
-    tags: ["Game Design", "Pixel Art", "JavaScript"],
-    link: "https://pixel-arcade.example.com"
+    tags: ["DBMS", "JAVA", "JavaScript"],
+    link: "https://github.com/tanishka-28/Faculty-Funding-Proposal-Management-System"
   },
-  "burger-bytes": {
-    title: "Burger Bytes",
-    description: "A fast-food ordering system with a delightful pixel art interface.",
+  "dermavision": {
+    title: "DermaVision AI",
+    description: "An AI based skin disease detection platform that uses machine learning to analyze skin images and provide diagnostic insights.",
     content: `
-      Burger Bytes is a modern food ordering platform that stands out with its unique pixel art interface, making the ordering process both fun and efficient.
-
-      The project demonstrates how retro-style visuals can enhance user experience in practical applications, creating memorable interactions for customers.
-
-      Key Features:
-
-      1. Interactive Menu
-      2. Real-time Order Tracking
-      3. Custom Order Builder
-      4. Loyalty Program
-      5. Mobile-first Design
-
-      Technical Stack:
-
-      - Next.js for the frontend
-      - Supabase for backend services
-      - Stripe for payments
-      - PWA support
-      - Real-time notifications
+      An AI-based skin disease detection platform that uses machine learning to analyze skin images and provide diagnostic insights.
     `,
-    imageUrl: "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
-    tags: ["UI/UX", "React", "Ecommerce"],
-    link: "https://burger-bytes.example.com"
+    tags: ["AI/ML", "React", "Web development"],
+    link: "https://github.com/tanishka-28/DermaVision-AI"
   }
 };
 
@@ -112,19 +92,6 @@ export default function WorksPost({ params }: { params: { slug: string } }) {
                   {tag}
                 </span>
               ))}
-            </div>
-
-            <div className="relative h-[400px] w-full mb-8">
-              <div className="absolute inset-4 border-4 border-foreground bg-primary/20 z-0"></div>
-              <div className="absolute inset-0 pixel-card overflow-hidden">
-                <Image
-                  src={work.imageUrl}
-                  alt={work.title}
-                  fill
-                  className="object-cover"
-                  style={{ imageRendering: "pixelated" }}
-                />
-              </div>
             </div>
 
             <PixelSeparator />

@@ -24,15 +24,15 @@ export default function AboutPage() {
             <h2 className="text-3xl font-bold">My Journey</h2>
             
             <p className="text-lg">
-              My fascination with pixel art began in the early days of gaming, where limited resolutions forced designers to make every pixel count. This appreciation evolved into a passion for creating digital experiences that combine nostalgic elements with modern functionality.
+            My journey into technology began with a curiosity about how websites, applications, and digital systems work behind the scenes. What started as exploring programming concepts soon grew into a passion for building projects that combine creativity with problem-solving.
             </p>
             
             <p className="text-lg">
-              Over the years, I've worked with startups, established companies, and independent creators to bring their visions to life through the unique lens of pixel art aesthetics.
+            As a Computer Science student, I've worked on projects ranging from full-stack web applications to AI-powered solutions. Each project has taught me something new—whether it's designing intuitive user experiences, working with databases, or applying machine learning to solve real-world challenges.
             </p>
             
             <p className="text-lg">
-              I believe that limitations breed creativity, and the constraints of pixel art encourage innovative solutions that stand out in today's digital landscape.
+            I believe the best way to learn is by building. Every project, challenge, and line of code has helped me grow as a developer, and I'm excited to continue exploring new technologies while creating meaningful and impactful solutions.
             </p>
           </div>
           

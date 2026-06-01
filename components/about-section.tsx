@@ -5,10 +5,10 @@ import { motion } from "framer-motion";
 import { BrainCircuitIcon, CodeIcon, PaintbrushIcon, GamepadIcon } from "lucide-react";
 
 const skills = [
-  { name: "Web Development", icon: <CodeIcon className="h-6 w-6" />, level: 90 },
+  { name: "Web Development", icon: <CodeIcon className="h-6 w-6" />, level: 80 },
   { name: "UI/UX Design", icon: <PaintbrushIcon className="h-6 w-6" />, level: 85 },
-  { name: "Game Development", icon: <GamepadIcon className="h-6 w-6" />, level: 75 },
-  { name: "AI Integration", icon: <BrainCircuitIcon className="h-6 w-6" />, level: 80 },
+  { name: "Core Java", icon: <GamepadIcon className="h-6 w-6" />, level: 90 },
+  { name: "DBMS", icon: <BrainCircuitIcon className="h-6 w-6" />, level: 90 },
 ];
 
 export function AboutSection() {
@@ -27,8 +27,8 @@ export function AboutSection() {
             <div className="absolute inset-4 border-4 border-primary z-0"></div>
             <div className="absolute inset-0 pixel-card overflow-hidden">
               <Image
-                src="https://images.pexels.com/photos/1181325/pexels-photo-1181325.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
-                alt="Developer portrait"
+                src="image2.webp"
+                alt="Developer mascot"
                 fill
                 className="object-cover"
                 style={{ imageRendering: "pixelated" }}
@@ -43,14 +43,20 @@ export function AboutSection() {
           transition={{ duration: 0.5 }}
           className="space-y-6"
         >
-          <h3 className="text-2xl font-bold">Hi, I'm PixelArtist</h3>
+          <h3 className="text-2xl font-bold">Hi, I'm an aspiring developer</h3>
           
           <p className="text-lg">
-            I'm a creative developer and designer with a passion for creating unique digital experiences. With over 5 years of experience, I specialize in building pixel-perfect websites and applications.
+            I'm a creative developer and designer with a passion for creating unique digital experiences.
           </p>
           
           <p className="text-lg">
-            My background in both design and development allows me to create cohesive experiences from concept to implementation. I'm particularly fond of pixel art aesthetics and retro gaming influences.
+          Creative and motivated Computer Engineering student with a strong interest in web 
+development and building user-focused digital solutions. Skilled in HTML, CSS, JavaScript, 
+Core Java, and MySQL, with hands-on experience through academic projects and 
+hackathons. Strong communicator with experience in leadership, outreach, public 
+speaking, and event management through technical communities and college activities. 
+Passionate about innovation, problem-solving, and creating impactful technology with a 
+blend of technical and creative thinking. .
           </p>
           
           <div className="space-y-4 mt-8">

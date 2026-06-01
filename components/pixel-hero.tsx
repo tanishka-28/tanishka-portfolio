@@ -23,7 +23,7 @@ export function PixelHero() {
               transition={{ delay: 0.3, duration: 0.5 }}
               className="px-4 py-2 bg-primary border-2 border-black inline-block"
             >
-              <p className="text-black font-bold">Welcome to my pixel world</p>
+              <p className="text-black font-bold">Welcome to my Portfolio</p>
             </motion.div>
             
             <motion.h1
@@ -32,7 +32,7 @@ export function PixelHero() {
               transition={{ delay: 0.6, duration: 0.5 }}
               className="text-4xl md:text-5xl lg:text-6xl font-bold"
             >
-              Crafting <span className="text-primary">Pixel-Perfect</span> Digital Experiences
+              <span className="text-primary">This is,</span> Hello, I am Tanishka Wagh
             </motion.h1>
             
             <motion.p
@@ -41,7 +41,7 @@ export function PixelHero() {
               transition={{ delay: 0.9, duration: 0.5 }}
               className="text-xl md:text-2xl"
             >
-              I design and build creative websites with pixel art aesthetics, bringing a unique retro feeling to modern web experiences.
+              I am a Computer Engineering Student pursuing my degree with a passion for web development and design.
             </motion.p>
           </div>
           
@@ -76,7 +76,7 @@ export function PixelHero() {
             <div className="absolute inset-4 border-4 border-black bg-primary/20 z-0"></div>
             <div className="absolute inset-0 pixel-card overflow-hidden">
               <Image
-                src="https://images.pexels.com/photos/2103864/pexels-photo-2103864.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
+                src="image1.jpeg"
                 alt="Pixel Art Portfolio"
                 fill
                 className="object-cover"
@@ -90,7 +90,7 @@ export function PixelHero() {
               className="absolute -bottom-6 -left-6 z-10"
             >
               <div className="bg-white dark:bg-background dark:text-foreground border-4 border-black p-4 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
-                <p className="text-lg font-bold">5+ Years Experience</p>
+                <p className="text-lg font-bold">Passionate Learner</p>
               </div>
             </motion.div>
             <motion.div
@@ -100,7 +100,7 @@ export function PixelHero() {
               className="absolute -top-6 -right-6 z-10"
             >
               <div className="bg-accent border-4 border-black p-4 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
-                <p className="text-lg font-bold text-white">20+ Projects</p>
+                <p className="text-lg font-bold text-white">Building Projects</p>
               </div>
             </motion.div>
           </div>

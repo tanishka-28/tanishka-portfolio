@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
-import { Gamepad2Icon, HomeIcon, FileTextIcon, BriefcaseIcon, UserIcon } from "lucide-react";
+import { HomeIcon, FileTextIcon, BriefcaseIcon, UserIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const navItems = [
@@ -18,6 +18,7 @@ const variants = {
     opacity: 0,
     y: 20
   },
+  
   visible: (i: number) => ({
     opacity: 1,
     y: 0,
@@ -59,24 +60,6 @@ export function NavMenu() {
           </Link>
         </motion.div>
       ))}
-      <motion.div
-        custom={navItems.length}
-        initial="hidden"
-        animate="visible"
-        variants={variants}
-        whileHover={{ scale: 1.1 }}
-        whileTap={{ scale: 0.95 }}
-      >
-        <Link 
-          href="https://github.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="pixel-button rounded-none flex flex-col items-center justify-center px-3 py-2 h-14 w-20 sm:w-24 bg-white dark:bg-foreground border-black hover:bg-primary/80"
-        >
-          <span className="mb-1"><Gamepad2Icon size={20} /></span>
-          <span className="text-xs sm:text-sm font-bold">Play</span>
-        </Link>
-      </motion.div>
     </nav>
   );
 }

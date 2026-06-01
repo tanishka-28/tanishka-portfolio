@@ -38,18 +38,18 @@ const featuredPosts = [
 
 const featuredWorks = [
   {
-    title: "Pixel Arcade",
-    description: "A retro-inspired game collection with modern gameplay mechanics.",
-    slug: "pixel-arcade",
-    imageUrl: "https://images.pexels.com/photos/3165335/pexels-photo-3165335.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
-    tags: ["Game Design", "Pixel Art", "JavaScript"]
+    title: "Faculty Funding Proposal Management System",
+    description: "A system for managing and tracking faculty funding proposals.",
+    slug: "faculty-funding",
+    image: "image3.jpg",
+    tags: ["Web Development", "Database", "JavaScript"]
   },
   {
-    title: "Burger Bytes",
-    description: "A fast-food ordering system with a delightful pixel art interface.",
-    slug: "burger-bytes",
-    imageUrl: "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
-    tags: ["UI/UX", "React", "Ecommerce"]
+    title: "DermaVision: AI-Powered Skin Analysis",
+    description: "An AI-driven application that analyzes skin conditions and provides risk level assessments.",
+    slug: "dermavision",
+    image: "image3.jpg",
+    tags: ["AI", "React", "Healthcare"]
   }
 ];
 
@@ -87,10 +87,8 @@ export default function Home() {
               title={work.title}
               description={work.description}
               slug={work.slug}
-              imageUrl={work.imageUrl}
               tags={work.tags}
-              index={index}
-            />
+              index={index} imageUrl={work.image}            />
           ))}
         </div>
       </section>
